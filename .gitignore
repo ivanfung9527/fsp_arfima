@@ -1,0 +1,28 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# Data files (proprietary - not for distribution)
+data/*.RData
+data/*.csv
+data/*.rds
+
+# Generated plots (regenerate from source)
+plots/*.png
+plots/*.jpg
+plots/*.pdf
+
+# R package build artifacts
+*.tar.gz
+*.zip
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# RStudio
+.Rproj.user/
